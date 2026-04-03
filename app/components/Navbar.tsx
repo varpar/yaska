@@ -26,12 +26,12 @@ export default function Navbar() {
   const [open, setOpen] = useState(false);
 
   return (
-    <header className="sticky top-0 z-50 bg-cream/95 backdrop-blur-sm border-b border-navy/10">
+    <header className="sticky top-0 z-50 bg-cream/90 backdrop-blur-md border-b border-navy/5">
       <nav className="mx-auto flex max-w-7xl items-center justify-between px-6 py-4 lg:px-8">
         {/* Logo */}
         <Link
           href="/"
-          className="text-2xl font-extrabold tracking-tight text-navy select-none"
+          className="font-heading text-2xl font-bold tracking-tight text-navy select-none"
         >
           YASKA
         </Link>
@@ -42,10 +42,9 @@ export default function Navbar() {
             <li key={href}>
               <Link
                 href={href}
-                className="group relative text-sm font-medium text-navy transition-colors duration-200 hover:text-blue"
+                className="text-[15px] font-medium tracking-wide uppercase text-navy transition-colors duration-200 hover:text-blue"
               >
                 {label}
-                <span className="absolute -bottom-1 left-0 h-0.5 w-full origin-left scale-x-0 bg-blue transition-transform duration-300 ease-out group-hover:scale-x-100" />
               </Link>
             </li>
           ))}
@@ -66,9 +65,9 @@ export default function Navbar() {
             <Menu className="size-5 text-navy" />
           </SheetTrigger>
 
-          <SheetContent side="right" className="bg-cream w-72">
+          <SheetContent side="right" className="bg-white w-72 rounded-none">
             <SheetHeader>
-              <SheetTitle className="text-2xl font-extrabold tracking-tight text-navy">
+              <SheetTitle className="font-heading text-2xl font-bold tracking-tight text-navy">
                 YASKA
               </SheetTitle>
               <SheetDescription className="sr-only">
@@ -76,10 +75,10 @@ export default function Navbar() {
               </SheetDescription>
             </SheetHeader>
 
-            <nav className="flex flex-col gap-2 px-4 pt-4">
+            <nav className="flex flex-col gap-1 px-4 pt-6">
               {NAV_LINKS.map(({ label, href }) => (
                 <SheetClose key={href} render={<Link href={href} />}>
-                  <span className="block rounded-lg px-3 py-2.5 text-lg font-medium text-navy transition-colors duration-200 hover:bg-navy/5 hover:text-blue">
+                  <span className="block px-3 py-2.5 text-[15px] font-medium tracking-wide uppercase text-navy transition-colors duration-200 hover:text-blue">
                     {label}
                   </span>
                 </SheetClose>

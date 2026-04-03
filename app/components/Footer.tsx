@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { Separator } from "@/components/ui/separator";
 
 const QUICK_LINKS = [
   { label: "Home", href: "/" },
@@ -11,14 +12,14 @@ const QUICK_LINKS = [
 export default function Footer() {
   return (
     <footer className="bg-navy text-white">
-      {/* Decorative accent */}
-      <div className="flex items-center gap-3 px-6 pt-1">
+      {/* Decorative accent — three sky bars decreasing in width */}
+      <div className="flex items-center gap-3 px-8 pt-1">
         <div className="h-[2px] w-16 bg-sky" />
         <div className="h-[2px] w-6 bg-sky/50" />
         <div className="h-[2px] w-3 bg-sky/30" />
       </div>
 
-      <div className="mx-auto max-w-7xl px-6 py-16 lg:px-8">
+      <div className="mx-auto max-w-7xl px-8 py-16">
         <div className="grid gap-12 md:grid-cols-3">
           {/* Column 1 — Brand */}
           <div>
@@ -29,12 +30,10 @@ export default function Footer() {
               YASKA
             </Link>
             <p className="mt-3 text-sm leading-relaxed text-white/70">
-              Technology consulting that moves the needle.
-              <br />
-              We build what matters.
+              Technology with purpose.
             </p>
             <p className="mt-6 text-xs text-white/40">
-              &copy; {new Date().getFullYear()} Yaska. All rights reserved.
+              &copy; 2024 Yaska. All rights reserved.
             </p>
           </div>
 
@@ -71,30 +70,18 @@ export default function Footer() {
                   hello@yaska.tech
                 </a>
               </li>
-              <li className="flex items-start gap-2 text-white/70">
-                <svg
-                  className="mt-0.5 h-4 w-4 shrink-0 text-sky"
-                  fill="none"
-                  viewBox="0 0 24 24"
-                  stroke="currentColor"
-                  strokeWidth={2}
-                >
-                  <path
-                    strokeLinecap="round"
-                    strokeLinejoin="round"
-                    d="M17.657 16.657L13.414 20.9a2 2 0 01-2.828 0l-4.243-4.243a8 8 0 1111.314 0z"
-                  />
-                  <path
-                    strokeLinecap="round"
-                    strokeLinejoin="round"
-                    d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"
-                  />
-                </svg>
-                <span>Remote-first, globally distributed</span>
+              <li className="text-white/70">
+                Working globally, based in India
               </li>
             </ul>
           </div>
         </div>
+
+        <Separator className="my-10 bg-white/10" />
+
+        <p className="text-center text-xs text-white/30">
+          Crafted with care by Yaska.
+        </p>
       </div>
     </footer>
   );
